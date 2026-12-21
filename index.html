@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Justin Chu — first-year math student who loves hockey and stats." />
+  <title>Justin Chu — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a href="#home" class="nav__logo">JC<span>.</span></a>
+      <button class="nav__toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+            <span class="theme-toggle__icon" aria-hidden="true">🌙</span>
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow">Hi, my name is</p>
+        <h1 class="hero__title">Justin Chu.</h1>
+        <h2 class="hero__subtitle">First-year math student who loves hockey and stats.</h2>
+        <p class="hero__lead">
+          I'm studying math and teaching myself to turn data into answers.
+          Lately that means building models around the sport I watch most:
+          <strong>hockey</strong>.
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#projects">View my work</a>
+          <a class="btn btn--ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">01.</span> About me</h2>
+        <div class="about">
+          <div class="about__text">
+            <p>
+              Hi, I'm Justin, a first-year math student. I've watched hockey
+              for as long as I can remember, and lately I've gotten curious
+              about the stats behind it, the kind of thing that explains why
+              a chance was dangerous and not just whether it went in.
+            </p>
+            <p>
+              I'm using projects like these to teach myself data analysis and
+              modeling from the ground up. Here's what I've been picking up
+              recently:
+            </p>
+            <ul class="about__list">
+              <li>Python</li>
+              <li>pandas &amp; NumPy</li>
+              <li>scikit-learn</li>
+              <li>Statistics &amp; probability</li>
+              <li>Jupyter notebooks</li>
+              <li>Git &amp; GitHub</li>
+            </ul>
+          </div>
+          <div class="about__photo">
+            <div class="about__photo-frame" aria-hidden="true">JC</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">02.</span> Things I've built</h2>
+        <div class="projects">
+          <article class="card">
+            <div class="card__top">
+              <span class="card__folder" aria-hidden="true">📁</span>
+              <div class="card__links">
+                <a href="https://github.com/JoeFoes/nhl-xg-model" aria-label="GitHub repository" title="Repository">GitHub</a>
+              </div>
+            </div>
+            <h3 class="card__title">NHL Expected Goals (xG) Model</h3>
+            <p class="card__desc">
+              A gradient-boosting expected-goals model trained on ~119k NHL
+              shots. Using a leakage-free, pre-shot feature set, it matches
+              MoneyPuck's production xG (AUC 0.777 vs 0.780) in a reproducible,
+              fully narrated notebook.
+            </p>
+            <ul class="card__tags">
+              <li>Python</li><li>pandas</li><li>scikit-learn</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <h2 class="section__title"><span class="section__num">03.</span> Skills</h2>
+        <div class="skills">
+          <div class="skills__group">
+            <h3>Languages</h3>
+            <ul><li>Python</li><li>SQL (learning)</li><li>LaTeX</li></ul>
+          </div>
+          <div class="skills__group">
+            <h3>Data &amp; ML</h3>
+            <ul><li>pandas</li><li>NumPy</li><li>scikit-learn</li><li>Matplotlib</li></ul>
+          </div>
+          <div class="skills__group">
+            <h3>Math</h3>
+            <ul><li>Statistics</li><li>Probability</li><li>Linear algebra</li><li>Calculus</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <p class="section__num section__num--center">04. What's next?</p>
+        <h2 class="contact__title">Get in touch</h2>
+        <p class="contact__text">
+          I'm always happy to talk hockey, stats, or anything data. Whether
+          you have a question or just want to say hi, my inbox is open.
+        </p>
+        <a class="btn btn--primary btn--lg" href="mailto:justinwlchu@gmail.com">Say hello</a>
+        <ul class="contact__socials" aria-label="Social links">
+          <li><a href="https://github.com/JoeFoes">GitHub</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built by Justin Chu · <span id="year"></span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
